@@ -1,0 +1,24 @@
+# Build outputs and artifacts
+build/
+build_*_*/
+*.bin
+*.elf
+*.map
+
+# Configuration files (commit sdkconfig.defaults instead)
+sdkconfig
+sdkconfig.old
+
+# ESP-IDF Component Manager downloaded cache
+managed_components/
+
+# IDE & Editor settings
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS generated files
+.DS_Store
+Thumbs.db
